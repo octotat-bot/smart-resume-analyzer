@@ -25,3 +25,6 @@ frontend/dist/
 
 # Service scripts (PIDs and logs)
 .run/
+
+# Demo video (uploaded separately)
+demo/
