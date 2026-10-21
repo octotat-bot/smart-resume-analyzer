@@ -1,5 +1,8 @@
 # Smart Resume Analyzer with AI-Based Feedback
 
+**Live app:** https://intern-skillorbit.vercel.app · **API:** https://resume-analyzer-api-7wa0.onrender.com/api/health
+(the free backend sleeps when idle; the first request can take up to a minute)
+
 Upload a resume (PDF or DOCX), pick a target role, and get:
 
 - a **score out of 100** from six weighted parameters, with the evidence behind every point;

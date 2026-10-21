@@ -7,7 +7,7 @@
 | Author | Mukund Mangla |
 | Date | October 2026 |
 | Repository | [github.com/octotat-bot/intern-skillorbit](https://github.com/octotat-bot/intern-skillorbit) |
-| Deployment | _Add the Render and Vercel URLs after deploying_ |
+| Live app | https://intern-skillorbit.vercel.app (API: https://resume-analyzer-api-7wa0.onrender.com) |
 
 ## Abstract
 
@@ -375,7 +375,7 @@ Labelling 30 or more real, anonymised resumes by two independent reviewers is th
 
 ## 8. Deployment
 
-The API is configured for Render and the frontend for Vercel, both on free tiers; the production server was verified locally with the exact deploy command.
+The API runs on Render and the frontend on Vercel, both on free tiers.
 
 ### 8.1 Backend on Render
 
@@ -400,7 +400,14 @@ CORS allows only the configured frontend and exposes the report filename header.
 
 Running gunicorn locally with the deploy command served health checks, uploads and analyses. Requests from the configured origin received CORS headers; other origins received none. For development, `./scripts/start.sh` starts both services (or `--prod` for gunicorn and a built frontend) and `./scripts/stop.sh` stops them.
 
-Live URLs: _add after deploying_.
+The deployed system was verified the same way: the health check, an upload, the analysis (the fresher sample scored 71, as it does locally), the PDF report and CORS from the Vercel origin all worked.
+
+Live URLs:
+
+- App: https://intern-skillorbit.vercel.app
+- API: https://resume-analyzer-api-7wa0.onrender.com (health check at `/api/health`)
+
+The free Render plan sleeps after 15 minutes without traffic, so the first request after a pause takes up to a minute.
 
 ## 9. Conclusion and future work
 
