@@ -17,6 +17,10 @@ The scoring, ATS matching and feedback are **deterministic and rule-based**: the
 role always produce the same result, and no LLM is involved. The AI layer is optional and the app
 works fully without an API key.
 
+The backend suite passes **336 tests** with **98% line coverage** across the application. [Reproduce the test run](#testing-and-evaluation)
+
+In the [saved evaluation](docs/evaluation.md), the scorer matched the assigned band for 8 of 12 synthetic resumes. All four misses landed one band higher than the reviewer’s label. The report includes the files and labels, which makes it possible to inspect where the scoring rules were generous. [Evaluation fixtures](backend/evaluation/samples) · [Scoring tests](backend/tests/test_scorer.py)
+
 ![Dashboard, dark theme](docs/screenshots/dashboard-dark.png)
 
 | Upload | Light theme | AI mode (no key: graceful fallback) | Mobile |
